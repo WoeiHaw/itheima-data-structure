@@ -1,4 +1,4 @@
-package queue;
+package priorityqueue;
 
 public interface Priority {
 

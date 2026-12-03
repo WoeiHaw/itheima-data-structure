@@ -1,6 +1,6 @@
-package queue;
+package priorityqueue;
 
-public class Entry implements Priority{
+public class Entry implements Priority {
     String value ;
     int priority;
     public Entry(String value, int priority){

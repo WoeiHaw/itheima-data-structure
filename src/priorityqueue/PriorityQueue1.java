@@ -1,4 +1,6 @@
-package queue;
+package priorityqueue;
+
+import queue.Queue;
 
 public class PriorityQueue1<E extends Priority> implements Queue<E> {
 

@@ -1,10 +1,7 @@
-package deque;
+package priorityqueue;
 
 import org.junit.jupiter.api.Test;
-import org.springframework.context.annotation.DeferredImportSelector;
-import queue.Entry;
-import queue.Priority;
-import queue.PriorityQueue1;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 
